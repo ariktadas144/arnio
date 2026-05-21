@@ -1,5 +1,49 @@
 # Changelog
 
+## [1.17.0](https://github.com/im-anishraj/arnio/compare/v1.16.0...v1.17.0) (2026-05-21)
+
+
+### Features
+
+* add dtype support to read_csv ([#951](https://github.com/im-anishraj/arnio/issues/951)) ([c106eef](https://github.com/im-anishraj/arnio/commit/c106eef7aa882208890a232972ef569c9f7b0776))
+* add DuckDB relation registration helper ([d5495a8](https://github.com/im-anishraj/arnio/commit/d5495a8ccbd36ce9499d38161c50cb87d6185b4a))
+* add near-constant column detection to quality reports ([#919](https://github.com/im-anishraj/arnio/issues/919)) ([dcf8835](https://github.com/im-anishraj/arnio/commit/dcf8835054ea4cd98e8cd059feb42f64a6cba346)), closes [#177](https://github.com/im-anishraj/arnio/issues/177)
+* add opt-in pipeline context object ([#164](https://github.com/im-anishraj/arnio/issues/164)) ([#873](https://github.com/im-anishraj/arnio/issues/873)) ([79ad338](https://github.com/im-anishraj/arnio/commit/79ad338d5e7f26fcd1197e64e6c485686dc04efd))
+* add select_columns cleaning primitive ([612b533](https://github.com/im-anishraj/arnio/commit/612b5336f4d8a888fa0918837162c40f60fbb3bf))
+* add skiprows parameter to read_csv ([8343e23](https://github.com/im-anishraj/arnio/commit/8343e23fa491ff69674399e48bd05f27b010ad7c))
+* **io:** add write_parquet() via optional pyarrow extra ([14ddc30](https://github.com/im-anishraj/arnio/commit/14ddc3021929de6a47deb1a5f8a61c3a572cdcab))
+* **schema:** treat empty and whitespace strings as nulls ([7c90e3f](https://github.com/im-anishraj/arnio/commit/7c90e3fe7186656846b7de12e8e3116fee5955fd))
+
+
+### Bug Fixes
+
+* centralize rename_columns validation ([#994](https://github.com/im-anishraj/arnio/issues/994)) ([d36f7af](https://github.com/im-anishraj/arnio/commit/d36f7af93bc3d0a9f390961fe120df23c4e57088))
+* escape newlines in quality markdown cells ([c914778](https://github.com/im-anishraj/arnio/commit/c914778b1e1506952fdb272d0f052884910669aa))
+* improve CSV permission error messages ([#989](https://github.com/im-anishraj/arnio/issues/989)) ([058d38b](https://github.com/im-anishraj/arnio/commit/058d38b77cece65d76762787315234cf8626bf8a))
+* improve numeric string compatibility messaging ([4cea32d](https://github.com/im-anishraj/arnio/commit/4cea32d7d6037bdb0aef51c140d93c952843e05f))
+* locale-independent CSV type inference and integer overflow handling ([a4a1f94](https://github.com/im-anishraj/arnio/commit/a4a1f947c999117be0200a9247fd4c2c8057397d))
+* preserve zero-column frame row count ([9b2f6df](https://github.com/im-anishraj/arnio/commit/9b2f6df782ffb2147fed365a036f45c11f78a40a))
+* prevent drop_duplicates row-key collisions ([4481cd1](https://github.com/im-anishraj/arnio/commit/4481cd13bb44bd3e99a92cd62ec521056d72188d))
+* reject empty subset for duplicate/null drops ([513bd71](https://github.com/im-anishraj/arnio/commit/513bd718c8276d041f09df4b484db849d639e710))
+* reject extra CSV fields ([9908349](https://github.com/im-anishraj/arnio/commit/9908349233e596eec765d3721a8d8bf3e3d45dd9))
+* relax CSV extension handling and infer TSV delimiter ([cc4423f](https://github.com/im-anishraj/arnio/commit/cc4423fa5f65755e707256592e63e408ecfbc818))
+* resolve pipeline shorthand ambiguity for columns named mapping ([#993](https://github.com/im-anishraj/arnio/issues/993)) ([e8e0f9c](https://github.com/im-anishraj/arnio/commit/e8e0f9c5bac39b11c5514059cf45808baaafeab6))
+* support Unicode file paths in read_csv, scan_csv and chunked reads ([#955](https://github.com/im-anishraj/arnio/issues/955)) ([756a61b](https://github.com/im-anishraj/arnio/commit/756a61bd22fdd25f24d2337a64f7de48018ce630))
+* validate boolean CSV options ([b0ce532](https://github.com/im-anishraj/arnio/commit/b0ce532bdce2cb56b62884dc3f93d47fc4adbfaa))
+
+
+### Performance Improvements
+
+* add sparse-null benchmark coverage ([6e7664c](https://github.com/im-anishraj/arnio/commit/6e7664c00464eef3336fda2957b21e5554000c1f))
+* replace integer parsing with from_chars ([3de01ba](https://github.com/im-anishraj/arnio/commit/3de01ba17ccc3a8c9961f913a2cb0c2e32d97654))
+
+
+### Documentation
+
+* add optimized light/dark theme logos ([#981](https://github.com/im-anishraj/arnio/issues/981)) ([35c679c](https://github.com/im-anishraj/arnio/commit/35c679c232374dc687b1a6d2e9e8a4e4b299b557))
+* add schema validation tutorial example ([ede51a7](https://github.com/im-anishraj/arnio/commit/ede51a7e1b5bcc6d85a97ba6e6e2ec0c4c410594))
+* add Windows build troubleshooting notes ([9317700](https://github.com/im-anishraj/arnio/commit/9317700c1d3fceeeb510997c486f2f6c9d5f6929))
+
 ## [1.16.0](https://github.com/im-anishraj/arnio/compare/v1.15.0...v1.16.0) (2026-05-20)
 
 
